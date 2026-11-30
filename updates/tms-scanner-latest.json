@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.8",
-  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.24/TMS-Scanner-1.8.apk",
-  "sha256": "88e2a94ceee350b23dbd49303783fade357183173cd77b175e515064745cf7f3",
-  "notes": "A new home screen; the section comes from TMS by itself; flashlight, sound, a counter, learner view, and sending that waits for TMS."
+  "versionCode": 19,
+  "versionName": "1.9",
+  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.32/TMS-Scanner-1.9.apk",
+  "sha256": "fa2305a2dbb996b7464eac792727bd572aa00747f94ad1cfc07e878ddde11bfe",
+  "notes": "Reads the set (A to D) the learner shaded on the answer sheet."
 }

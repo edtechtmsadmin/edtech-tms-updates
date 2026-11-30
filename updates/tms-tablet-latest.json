@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.3.19",
-  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.29/TMS-Tablet-1.3.19.apk",
-  "sha256": "f3dfd438c1b160d07fede08dcb1c8d4773acd3564ddcea498bcb870a79bfd8bb",
-  "notes": "Everything in TMS Desktop 1.6.29 for the tablet."
+  "versionCode": 32,
+  "versionName": "1.3.22",
+  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.32/TMS-Tablet-1.3.22.apk",
+  "sha256": "437ca73aec75342215dd198fa8d92b7689f67c5afac4113634d198bd0f725402",
+  "notes": "Everything in TMS Desktop 1.6.32 for the tablet."
 }
