@@ -1,17 +1,17 @@
 {
-  "version": "1.6.32",
-  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.32/TMS-Desktop-Setup-v1.6.32.exe",
-  "sha256": "cac20cccaf2b9fadb19eae7a1efb02d514525e38f887e267a985da0f054c1cf6",
-  "size": 196923948,
-  "notes": "TMS Desktop 1.6.32: Test Maker - questions you check before they go in the test paper, your AI app writes the kinds and numbers you choose (with pictures and proper formulas), real test-paper pages, the TOS uses the Exam Scanner’s choices and Send to Exam Scanner makes a ready exam for every class; matching type with its own Column B; DepEd competencies read again; E-Class Record weights editable (DepEd’s by default) and the record fills the window. Your school data and license stay.",
+  "version": "1.6.33",
+  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.33/TMS-Desktop-Setup-v1.6.33.exe",
+  "sha256": "3e327b59c6c38211d2537f90fda0daa04f89b0639bafd47dbd0f318d7d8d47f0",
+  "size": 196928177,
+  "notes": "TMS Desktop 1.6.33: identification on paper is checked with your C or X beside each writing box (no extra space) in Test Maker, TeachHub and the Exam Scanner; Copy AI prompt always copies; a busy AI is tried again; the competency list stays inside the question window; answer-sheet numbers no longer touch the boxes. Your school data and license stay.",
   "mandatory": false,
   "mac": {
-    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.32/TMS-Desktop-Mac-Update-v1.6.32.zip",
-    "sha256": "940f43bf084c0d8329500fc78e61391a344b61df2badd3ea19c1ad992909ffb7",
-    "size": 7185983,
+    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.33/TMS-Desktop-Mac-Update-v1.6.33.zip",
+    "sha256": "42003500d09cd0abba2258048de97e9e8f1d4d6054f7d5d83bc2a86cec1fa581",
+    "size": 7189122,
     "electron": "22.3.27",
-    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.32/TMS-Desktop-Mac-v1.6.32.zip",
-    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.32/TMS-Desktop-Mac-v1.6.32.zip",
+    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.33/TMS-Desktop-Mac-v1.6.33.zip",
+    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.33/TMS-Desktop-Mac-v1.6.33.zip",
     "page": "https://edtechtmsadmin.github.io/edtech-tms-updates/"
   }
 }
