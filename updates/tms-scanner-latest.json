@@ -1,7 +1,7 @@
 {
   "versionCode": 19,
   "versionName": "1.9",
-  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.35/TMS-Scanner-1.9.apk",
+  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.39/TMS-Scanner-1.9.apk",
   "sha256": "fa2305a2dbb996b7464eac792727bd572aa00747f94ad1cfc07e878ddde11bfe",
   "notes": "Reads the set (A to D) the learner shaded on the answer sheet."
 }

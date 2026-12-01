@@ -1,17 +1,17 @@
 {
-  "version": "1.6.35",
-  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.35/TMS-Desktop-Setup-v1.6.35.exe",
-  "sha256": "93da99fbfc63c07633bb81f94c604e116f4c6d27ba5bdf7b4303d8c50ca9e230",
-  "size": 196940367,
-  "notes": "TMS Desktop 1.6.35: TeachHub quizzes and exams no longer lag; Test Maker shows the answer key of every set, imports every question of a file with its pictures and says whether the TOS has enough, types a box’s missing questions one after another, finds subjects in Competencies from by typing; the TOS keeps its place while you type the days and has no Grade & Section. Your school data and license stay.",
+  "version": "1.6.39",
+  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.39/TMS-Desktop-Setup-v1.6.39.exe",
+  "sha256": "23b3d6567be03b43487c5badeca1fa934497834b669d376ade823743df13c7d2",
+  "size": 196963718,
+  "notes": "TMS Desktop 1.6.39: TeachHub’s paper test opens at once when clicked, and you choose the answer sheet’s columns (1 to 4) as in the Exam Scanner; Test Maker reads imported questions the same as TeachHub (every question kept, figures with their questions, JSON files, Import answer key), can use the whole imported file as the test paper, and sets every answer in one window (Set the answer key); a test paper saved as Word looks exactly like the screen, pictures have a size choice and a saved window shows; answer sheets print the name as GIVEN M.I. FAMILY. Your school data and license stay.",
   "mandatory": false,
   "mac": {
-    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.35/TMS-Desktop-Mac-Update-v1.6.35.zip",
-    "sha256": "048e10518f556d1efdb5131dca308b6ed2666f10bc8798ad44fbb9adf210db6b",
-    "size": 7195122,
+    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.39/TMS-Desktop-Mac-Update-v1.6.39.zip",
+    "sha256": "6ed057b38f6314564d63a9326c2eda22afcdf76bdea887d9870cdb058a590095",
+    "size": 7206490,
     "electron": "22.3.27",
-    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.35/TMS-Desktop-Mac-v1.6.35.zip",
-    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.35/TMS-Desktop-Mac-v1.6.35.zip",
+    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.39/TMS-Desktop-Mac-v1.6.39.zip",
+    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.39/TMS-Desktop-Mac-v1.6.39.zip",
     "page": "https://edtechtmsadmin.github.io/edtech-tms-updates/"
   }
 }
