@@ -1,17 +1,17 @@
 {
-  "version": "1.6.39",
-  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.39/TMS-Desktop-Setup-v1.6.39.exe",
-  "sha256": "23b3d6567be03b43487c5badeca1fa934497834b669d376ade823743df13c7d2",
-  "size": 196963718,
-  "notes": "TMS Desktop 1.6.39: TeachHub’s paper test opens at once when clicked, and you choose the answer sheet’s columns (1 to 4) as in the Exam Scanner; Test Maker reads imported questions the same as TeachHub (every question kept, figures with their questions, JSON files, Import answer key), can use the whole imported file as the test paper, and sets every answer in one window (Set the answer key); a test paper saved as Word looks exactly like the screen, pictures have a size choice and a saved window shows; answer sheets print the name as GIVEN M.I. FAMILY. Your school data and license stay.",
+  "version": "1.6.40",
+  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.40/TMS-Desktop-Setup-v1.6.40.exe",
+  "sha256": "e870ff7586824f55c45b71c7e9cfad7070a4ddad82f146042e6301a5af5ff3f0",
+  "size": 197083580,
+  "notes": "TMS Desktop 1.6.40: new ILAW Lesson Planner (Assessment › ILAW Lesson Planner). A ready-to-teach ILAW lesson plan (DepEd Order No. 016, s. 2026) in the division template, written by your own AI app from a short form: TMS fills in your class, term and week, the next competency and your last results; copy, paste the answer back, and TMS checks it and prints it on A4, Short, Long or Legal, with the appendices. Connect my AI (optional) writes it with one click. Your school data and license stay.",
   "mandatory": false,
   "mac": {
-    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.39/TMS-Desktop-Mac-Update-v1.6.39.zip",
-    "sha256": "6ed057b38f6314564d63a9326c2eda22afcdf76bdea887d9870cdb058a590095",
-    "size": 7206490,
+    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.40/TMS-Desktop-Mac-Update-v1.6.40.zip",
+    "sha256": "bd7e1bbc45c9c26ab4ebe83c31d988013856a33df4fc4356b93bf83fc9f8d6e5",
+    "size": 7266738,
     "electron": "22.3.27",
-    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.39/TMS-Desktop-Mac-v1.6.39.zip",
-    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.39/TMS-Desktop-Mac-v1.6.39.zip",
+    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.40/TMS-Desktop-Mac-v1.6.40.zip",
+    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.40/TMS-Desktop-Mac-v1.6.40.zip",
     "page": "https://edtechtmsadmin.github.io/edtech-tms-updates/"
   }
 }
