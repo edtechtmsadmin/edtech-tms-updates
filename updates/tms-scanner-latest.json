@@ -1,7 +1,7 @@
 {
   "versionCode": 21,
   "versionName": "1.11",
-  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.43/TMS-Scanner-1.11.apk",
+  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.44/TMS-Scanner-1.11.apk",
   "sha256": "f29df4219906b3b3c6f802f37e5577facdaee545189760d36d75bf70618f3000",
   "notes": "Reads the simpler QR code and the class number sheet, and says what to do when TMS cannot be reached."
 }

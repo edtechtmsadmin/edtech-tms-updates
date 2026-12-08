@@ -1,17 +1,17 @@
 {
-  "version": "1.6.43",
-  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.43/TMS-Desktop-Setup-v1.6.43.exe",
-  "sha256": "b8092dd45cfae124e9829638fd3bac9cc59690896b72466cf995fb4ec1c719ce",
-  "size": 197208625,
-  "notes": "TMS Desktop 1.6.43: ALS classes (DepEd Order No. 001, s. 2026): learning plans for each learner (Annex B), class progress by Learning Strand and the 4 portfolio checks, and the ALS forms (AF2 enrolment form, ILA and Record of Progress, the two certificates). Lesson Planner COT for SY 2025-2026 with Master Teachers. Exam Scanner: class number sheet for photocopying, simpler QR code, help when Windows blocks the phone. Test Maker: new Make the exam look. Your school data and license stay.",
+  "version": "1.6.44",
+  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.44/TMS-Desktop-Setup-v1.6.44.exe",
+  "sha256": "ee948cf2b9bd186cac4e4f9e369e280fd7f92e2ce90657f8b50e972cc66e4c13",
+  "size": 197243725,
+  "notes": "TMS Desktop 1.6.44: Start a new school year from the year at the top right: one window shows what comes with you, what starts empty and what stays saved in last year; bring your exams along; a full backup is made first. Add Class > Bring from last year moves learners up one grade with their details and photos. One backup: TMS Backup now saves and restores TeachHub too. TeachHub follows the TMS school year. Your school data and license stay.",
   "mandatory": false,
   "mac": {
-    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.43/TMS-Desktop-Mac-Update-v1.6.43.zip",
-    "sha256": "3ee4f3a7a82efd028658d4d6ce4d38fd8a94ea6716bb6fd3155ead16430c77cd",
-    "size": 7320858,
+    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.44/TMS-Desktop-Mac-Update-v1.6.44.zip",
+    "sha256": "d725516e83139b99493daecee3f6b6f51604ab9cf241e6e9bf932a143477d5d5",
+    "size": 7338546,
     "electron": "22.3.27",
-    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.43/TMS-Desktop-Mac-v1.6.43.zip",
-    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.43/TMS-Desktop-Mac-v1.6.43.zip",
+    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.44/TMS-Desktop-Mac-v1.6.44.zip",
+    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.44/TMS-Desktop-Mac-v1.6.44.zip",
     "page": "https://edtechtmsadmin.github.io/edtech-tms-updates/"
   }
 }
