@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.14",
-  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.49/TMS-Scanner-1.14.apk",
-  "sha256": "396e67535fa1ed07cfe9cef1896f997637a38f5174101cf7c53ab0d8ef1cd4e3",
-  "notes": "Sends each sheet once, asks for a blank C / X grade, and no longer takes a logo for a corner square."
+  "versionCode": 25,
+  "versionName": "1.15",
+  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.50/TMS-Scanner-1.15.apk",
+  "sha256": "09efa8a89d14c7cdfc8f7bf11793e49d7b3b4d4f75109e724780a0d0174c1ca9",
+  "notes": "Keeps to the four corner squares: a logo, the QR code or a second sheet on the paper no longer takes its focus."
 }

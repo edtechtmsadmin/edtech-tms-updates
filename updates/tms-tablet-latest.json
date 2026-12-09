@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "1.3.39",
-  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.49/TMS-Tablet-1.3.39.apk",
-  "sha256": "3a060e9cb3b3ddad3dab629cd02edd8cc4088284000f3a25eda981fbc8687c0d",
-  "notes": "Item Analysis fills every page and the box at the top chooses the section, as in TMS Desktop 1.6.49."
+  "versionCode": 50,
+  "versionName": "1.3.40",
+  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.50/TMS-Tablet-1.3.40.apk",
+  "sha256": "9e5ddc59e177a5bb92277d32c6945e0d9df3fa8b965f8786c1b6b51fa15070bc",
+  "notes": "The Exam Scanner lists each section once and Item Analysis shows every section's scanned sheets, as in TMS Desktop 1.6.50."
 }

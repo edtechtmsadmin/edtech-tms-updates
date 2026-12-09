@@ -1,17 +1,17 @@
 {
-  "version": "1.6.49",
-  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.49/TMS-Desktop-Setup-v1.6.49.exe",
-  "sha256": "80bc56eda705fdf764fd5d8115edae4d5a9c5606cbd5d84061afd4635f880b3c",
-  "size": 197284470,
-  "notes": "TMS Desktop 1.6.49: Item Analysis fills every page on every laptop (before, on some laptops the last item of a page went alone onto the next page with a blank space after it), the box at the top chooses the section, and a section without scanned answer sheets is named in a note. Your school data and license stay.",
+  "version": "1.6.50",
+  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.50/TMS-Desktop-Setup-v1.6.50.exe",
+  "sha256": "ed16a78fdb034bb0e1aa02ed16244d05858ef61660c729eb47d9617447329191",
+  "size": 197290895,
+  "notes": "TMS Desktop 1.6.50: the Exam Scanner lists each section once (the subject tells where the scores go) and can send saved scores to the E-Class Record again; Item Analysis shows the scanned sheets of every section. Your school data and license stay.",
   "mandatory": false,
   "mac": {
-    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.49/TMS-Desktop-Mac-Update-v1.6.49.zip",
-    "sha256": "922ea33db54d8f6479cfecaf8875a78883250d5a411f970ec95fa4f0762f26b5",
-    "size": 7359673,
+    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.50/TMS-Desktop-Mac-Update-v1.6.50.zip",
+    "sha256": "5f6c66205c909b6a71c124af356f947191895adf4b9bc6967056223e95878b30",
+    "size": 7362628,
     "electron": "22.3.27",
-    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.49/TMS-Desktop-Mac-v1.6.49.zip",
-    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.49/TMS-Desktop-Mac-v1.6.49.zip",
+    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.50/TMS-Desktop-Mac-v1.6.50.zip",
+    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.50/TMS-Desktop-Mac-v1.6.50.zip",
     "page": "https://edtechtmsadmin.github.io/edtech-tms-updates/"
   }
 }
