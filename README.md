@@ -6,11 +6,11 @@ Official update server for EdTech TMS Desktop.
 
 Latest Version:
 
-TMS Desktop 1.6.44 (December 2026)
+TMS Desktop 1.6.46 (December 2026)
 
 - TeachHub Student for Android 1.8.1
-- TMS Tablet 1.3.34 (Android tablets)
-- TMS Exam Scanner 1.9
+- TMS Tablet 1.3.36 (Android tablets)
+- TMS Exam Scanner 1.12
 
 Supported:
 
