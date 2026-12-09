@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "1.3.36",
-  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.46/TMS-Tablet-1.3.36.apk",
-  "sha256": "1a9946fb9ea620b4ea675909167c90bc2ccb10d14e5ae263a27ea1b3c7712458",
-  "notes": "Phone QR codes with a white border, MAPEH parts and light pencil marks, as in TMS Desktop 1.6.46."
+  "versionCode": 47,
+  "versionName": "1.3.37",
+  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.47/TMS-Tablet-1.3.37.apk",
+  "sha256": "5e110cbda41c7777f45607601bf62f2121f6ebcb80ff1bcccb9eb713414ee47e",
+  "notes": "The Exam Scanner reads curved answer sheets, as in TMS Desktop 1.6.47."
 }

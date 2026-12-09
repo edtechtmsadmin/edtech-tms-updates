@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.12",
-  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.46/TMS-Scanner-1.12.apk",
-  "sha256": "9f88c52baf54f489031366540689e09e7fe0871f570e68deac09e9c2acf08ac3",
-  "notes": "Reads light pencil marks as shaded (one clear mark alone in its row); erased marks still count as blank."
+  "versionCode": 23,
+  "versionName": "1.13",
+  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.47/TMS-Scanner-1.13.apk",
+  "sha256": "41bf9017032e598a392d54ba97bb43afdfd2a717e03c60d0377a78ed0cf271f1",
+  "notes": "Reads curved answer sheets right and reads an unsure item again from the next picture."
 }

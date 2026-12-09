@@ -1,17 +1,17 @@
 {
-  "version": "1.6.46",
-  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.46/TMS-Desktop-Setup-v1.6.46.exe",
-  "sha256": "0f3ad3389f48df87f5c455ad3f49077ef73a23e8a5764e8b4bf4a1ee651b2d8b",
-  "size": 197278862,
-  "notes": "TMS Desktop 1.6.46: Phone QR codes now have their own white border, so the TMS Exam Scanner app reads them in dark mode too. MAPEH exams go into Music and Arts and PE and Health. The Exam Scanner reads light pencil marks, and the phone check no longer says Windows is blocking the phone by mistake. The E-Class Record copies, pastes, cuts and undoes like Excel. Your school data and license stay.",
+  "version": "1.6.47",
+  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.47/TMS-Desktop-Setup-v1.6.47.exe",
+  "sha256": "76f292c1cd33e1760f0721f1b4b4eaebfb248f5ea9f921a857b0183489fa1200",
+  "size": 197280581,
+  "notes": "TMS Desktop 1.6.47: the Exam Scanner reads answer sheets better. A curved sheet or one not lying flat is read right, and a sheet sent from the phone keeps what the phone read clearly, so most sheets are saved by themselves. Your school data and license stay.",
   "mandatory": false,
   "mac": {
-    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.46/TMS-Desktop-Mac-Update-v1.6.46.zip",
-    "sha256": "86c2568652c3cbf94646a4e8f4be9f2489a91c903a83fa9c76ff38ed5fc91a09",
-    "size": 7355900,
+    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.47/TMS-Desktop-Mac-Update-v1.6.47.zip",
+    "sha256": "e422c1fafd33f30d4943bea459f3a0bccdd69021d9329f364048109bf7a440df",
+    "size": 7357670,
     "electron": "22.3.27",
-    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.46/TMS-Desktop-Mac-v1.6.46.zip",
-    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.46/TMS-Desktop-Mac-v1.6.46.zip",
+    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.47/TMS-Desktop-Mac-v1.6.47.zip",
+    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.47/TMS-Desktop-Mac-v1.6.47.zip",
     "page": "https://edtechtmsadmin.github.io/edtech-tms-updates/"
   }
 }
