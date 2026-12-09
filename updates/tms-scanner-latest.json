@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.13",
-  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.47/TMS-Scanner-1.13.apk",
-  "sha256": "41bf9017032e598a392d54ba97bb43afdfd2a717e03c60d0377a78ed0cf271f1",
-  "notes": "Reads curved answer sheets right and reads an unsure item again from the next picture."
+  "versionCode": 24,
+  "versionName": "1.14",
+  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.48/TMS-Scanner-1.14.apk",
+  "sha256": "396e67535fa1ed07cfe9cef1896f997637a38f5174101cf7c53ab0d8ef1cd4e3",
+  "notes": "Sends each sheet once, asks for a blank C / X grade, and no longer takes a logo for a corner square."
 }

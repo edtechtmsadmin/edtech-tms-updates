@@ -1,17 +1,17 @@
 {
-  "version": "1.6.47",
-  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.47/TMS-Desktop-Setup-v1.6.47.exe",
-  "sha256": "76f292c1cd33e1760f0721f1b4b4eaebfb248f5ea9f921a857b0183489fa1200",
-  "size": 197280581,
-  "notes": "TMS Desktop 1.6.47: the Exam Scanner reads answer sheets better. A curved sheet or one not lying flat is read right, and a sheet sent from the phone keeps what the phone read clearly, so most sheets are saved by themselves. Your school data and license stay.",
+  "version": "1.6.48",
+  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.48/TMS-Desktop-Setup-v1.6.48.exe",
+  "sha256": "8d7e9f3556228c61644d4a514db5c5c1ca03719b972a142871df2e779c001efd",
+  "size": 197283670,
+  "notes": "TMS Desktop 1.6.48: the phone scanner sends each sheet once, asks for a blank C / X grade on the phone, and no longer takes a logo for a corner square. A sheet whose score is already in the E-Class Record saves by itself when it is the same score; a different score is shown and Save puts the new one there. Your school data and license stay.",
   "mandatory": false,
   "mac": {
-    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.47/TMS-Desktop-Mac-Update-v1.6.47.zip",
-    "sha256": "e422c1fafd33f30d4943bea459f3a0bccdd69021d9329f364048109bf7a440df",
-    "size": 7357670,
+    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.48/TMS-Desktop-Mac-Update-v1.6.48.zip",
+    "sha256": "c44e8c26f284cb692f6a53a4f494d239de43a3afa7eed26af97337ec4218c06a",
+    "size": 7359058,
     "electron": "22.3.27",
-    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.47/TMS-Desktop-Mac-v1.6.47.zip",
-    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.47/TMS-Desktop-Mac-v1.6.47.zip",
+    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.48/TMS-Desktop-Mac-v1.6.48.zip",
+    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.48/TMS-Desktop-Mac-v1.6.48.zip",
     "page": "https://edtechtmsadmin.github.io/edtech-tms-updates/"
   }
 }
