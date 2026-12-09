@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "1.3.34",
-  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.44/TMS-Tablet-1.3.34.apk",
-  "sha256": "37ece1ea97b718b2738ed836352ff0f53daf8a376a0de1b1b582f00fbfbacf1f",
-  "notes": "Start a new school year, Bring from last year, and the class counts in School Years, as in TMS Desktop 1.6.44."
+  "versionCode": 46,
+  "versionName": "1.3.36",
+  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.46/TMS-Tablet-1.3.36.apk",
+  "sha256": "1a9946fb9ea620b4ea675909167c90bc2ccb10d14e5ae263a27ea1b3c7712458",
+  "notes": "Phone QR codes with a white border, MAPEH parts and light pencil marks, as in TMS Desktop 1.6.46."
 }

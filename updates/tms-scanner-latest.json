@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.11",
-  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.44/TMS-Scanner-1.11.apk",
-  "sha256": "f29df4219906b3b3c6f802f37e5577facdaee545189760d36d75bf70618f3000",
-  "notes": "Reads the simpler QR code and the class number sheet, and says what to do when TMS cannot be reached."
+  "versionCode": 22,
+  "versionName": "1.12",
+  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.46/TMS-Scanner-1.12.apk",
+  "sha256": "9f88c52baf54f489031366540689e09e7fe0871f570e68deac09e9c2acf08ac3",
+  "notes": "Reads light pencil marks as shaded (one clear mark alone in its row); erased marks still count as blank."
 }
