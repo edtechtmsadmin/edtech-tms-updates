@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "1.3.40",
-  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.50/TMS-Tablet-1.3.40.apk",
-  "sha256": "9e5ddc59e177a5bb92277d32c6945e0d9df3fa8b965f8786c1b6b51fa15070bc",
-  "notes": "The Exam Scanner lists each section once and Item Analysis shows every section's scanned sheets, as in TMS Desktop 1.6.50."
+  "versionCode": 51,
+  "versionName": "1.3.41",
+  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.51/TMS-Tablet-1.3.41.apk",
+  "sha256": "264a677e845f07c953d0041d1177b3fc61cbc003c5fa9f4dbbe9d29c3f59aae7",
+  "notes": "The new Dashboard, My Classes binders, School Forms folders and Suggest a feature, as in TMS Desktop 1.6.51."
 }
