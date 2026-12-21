@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "1.3.41",
-  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.51/TMS-Tablet-1.3.41.apk",
-  "sha256": "264a677e845f07c953d0041d1177b3fc61cbc003c5fa9f4dbbe9d29c3f59aae7",
-  "notes": "The new Dashboard, My Classes binders, School Forms folders and Suggest a feature, as in TMS Desktop 1.6.51."
+  "versionCode": 52,
+  "versionName": "1.3.42",
+  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.52/TMS-Tablet-1.3.42.apk",
+  "sha256": "e12fd6b82e1e9c5dbb8d73314e0c695778442f12de843e4638412003c2857797",
+  "notes": "Grade 12 subjects, subject terms, attendance fixes and the new Exam Scanner page, as in TMS Desktop 1.6.52."
 }

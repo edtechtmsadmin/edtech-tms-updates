@@ -1,17 +1,17 @@
 {
-  "version": "1.6.51",
-  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.51/TMS-Desktop-Setup-v1.6.51.exe",
-  "sha256": "1bf15df5e08010ef85a8b2991cb81ea78af019b2162a148d9dc5a6cff26346a0",
-  "size": 197326658,
-  "notes": "TMS Desktop 1.6.51: a new Dashboard (the teacher's desk), My Classes as binders, School Forms as folders, Suggest a feature by email, and TeachHub on the classroom connection only. Your school data and license stay.",
+  "version": "1.6.52",
+  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.52/TMS-Desktop-Setup-v1.6.52.exe",
+  "sha256": "0b66d548d6e5eeae2ae2d183eed653028f708a1234425570b748f05a3c5cc6c1",
+  "size": 197341963,
+  "notes": "TMS Desktop 1.6.52: every Grade 12 subject in Add Class, MAPEH as one subject, Grades 4 to 12, subject terms for SF9 and SF10, attendance fixes, and a new Exam Scanner page grouped by section. Your school data and license stay.",
   "mandatory": false,
   "mac": {
-    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.51/TMS-Desktop-Mac-Update-v1.6.51.zip",
-    "sha256": "e2e2da637b6f56cb2aa07a20944b7c82828d7f09b559224a152f659c6ae28a4d",
-    "size": 7380728,
+    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.52/TMS-Desktop-Mac-Update-v1.6.52.zip",
+    "sha256": "498daa19d94b651f977eb74772e5334007d9ef2b8fafb0562d03976c2266afca",
+    "size": 7388428,
     "electron": "22.3.27",
-    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.51/TMS-Desktop-Mac-v1.6.51.zip",
-    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.51/TMS-Desktop-Mac-v1.6.51.zip",
+    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.52/TMS-Desktop-Mac-v1.6.52.zip",
+    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.52/TMS-Desktop-Mac-v1.6.52.zip",
     "page": "https://edtechtmsadmin.github.io/edtech-tms-updates/"
   }
 }
