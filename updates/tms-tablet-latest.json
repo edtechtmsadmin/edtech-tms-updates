@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "1.3.42",
-  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.52/TMS-Tablet-1.3.42.apk",
-  "sha256": "e12fd6b82e1e9c5dbb8d73314e0c695778442f12de843e4638412003c2857797",
-  "notes": "Grade 12 subjects, subject terms, attendance fixes and the new Exam Scanner page, as in TMS Desktop 1.6.52."
+  "versionCode": 53,
+  "versionName": "1.3.43",
+  "apk": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.53/TMS-Tablet-1.3.43.apk",
+  "sha256": "9ded2b000bd824a03bc4f30f2798240f1c0c175264da77c2baaba8f4000904e3",
+  "notes": "Faster pages, as in TMS Desktop 1.6.53."
 }
