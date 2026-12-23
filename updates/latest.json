@@ -1,17 +1,17 @@
 {
-  "version": "1.6.53",
-  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.53/TMS-Desktop-Setup-v1.6.53.exe",
-  "sha256": "45c5a625155370a028cf5d8ab5600579b0bcb53d41ba399e03c00ee01250cf5e",
-  "size": 197341663,
-  "notes": "TMS Desktop 1.6.53: faster on older laptops. TMS opens once, and the E-Class Record, My Classes, School Forms, the Exam Scanner and the Dashboard open faster. Your school data and license stay.",
+  "version": "1.6.54",
+  "setupUrl": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.54/TMS-Desktop-Setup-v1.6.54.exe",
+  "sha256": "5cf1f20fc5791cc9fa4c7f69b8a577fa3064443ea71562c68d9013454a645f20",
+  "size": 197430577,
+  "notes": "TMS Desktop 1.6.54: TeachHub has a new look on every page, full-page New assignment and New activity sheet, easier Record scores, and easier reading in dark mode. Your school data and license stay.",
   "mandatory": false,
   "mac": {
-    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.53/TMS-Desktop-Mac-Update-v1.6.53.zip",
-    "sha256": "8bddbf9b65c21d98054d87e6a9b05822c3a8a3c307138ed2ce634902b2efb6a6",
-    "size": 7388875,
+    "url": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.54/TMS-Desktop-Mac-Update-v1.6.54.zip",
+    "sha256": "bf074556f5845c6aeadba55af6166ff7c03e6b5f028c680697b4afc0832f87d3",
+    "size": 7433559,
     "electron": "22.3.27",
-    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.53/TMS-Desktop-Mac-v1.6.53.zip",
-    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.53/TMS-Desktop-Mac-v1.6.53.zip",
+    "appleChip": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.54/TMS-Desktop-Mac-v1.6.54.zip",
+    "intel": "https://github.com/edtechtmsadmin/edtech-tms-updates/releases/download/v1.6.54/TMS-Desktop-Mac-v1.6.54.zip",
     "page": "https://edtechtmsadmin.github.io/edtech-tms-updates/"
   }
 }
